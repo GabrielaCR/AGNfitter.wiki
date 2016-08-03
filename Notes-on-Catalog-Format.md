@@ -2,7 +2,7 @@
 Notes on Catalog Format
 ------------
 
-All you need to fit your data with AGNfitter is your catalog and to specify your catalog format and the filters you need in the SETTING_AGNfitter.py file.  AGNfitter is able to read catalogs in ASCII and FITS format in any kind of units (it uses Astropy for conversion). 
+All you need to fit your data with AGNfitter is your catalog and to specify its format and the filters you need in the SETTING_AGNfitter.py file.  AGNfitter is able to read catalogs in ASCII and FITS format in any kind of units (it uses Astropy for conversion). 
 
 For **ASCII files**, the header information is not relevant. You need to specify the column indexes of frequencies ( or wavelengths), fluxes, and flux errors as integer arrays as asked in the SETTINGS file. It is very important that there is an element by element correspondence in these three arrays. The order of the bands is not relevant, since it will be sorted by frequency automatically.
 
